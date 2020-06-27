@@ -7,6 +7,9 @@
 public static SpExecResultNonQuery RunProcNonQuery(SpExecInputNonQuery input)
 ```
 
-## Parameters
-**input** SpExecInputNonQuery
+## Input Model **SpExecInputNonQuery**
+
+
+## Return Model SpExecResultNonQuery
+
 
