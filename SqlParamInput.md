@@ -1,16 +1,17 @@
 # SqlParamInput Class
 Namespace: **SQLProcTester.Models**
-<br/><br/>Simplified
-<br/>Contains all the information required to run a query-type stored procedure and control execution behavior.
+<br/><br/>Simplified SqlParameter info 
+<br/>Contains all the information required to create SQLCommand.Parameter objects during execution.
 ```C#
-public class SpExecInput
+public class SqlParamInput
 ``` 
 ## Properties
-**ConnectionString** **(String)**\
- The SqlServer database connection string, including database name
+**Name (String)**\
+ The name of the SqlCommand.Parameter to be created
 <br/><br/>
-**SpName (String)**\
- The name of the stored procedure to execute
+**Type (String)**\
+ The parameter data type
+
 <br/><br/>
 **CommandTimeout (int?)**\
   The wait time (in seconds) before terminating the attempt to execute a command and generating an error
