@@ -1,11 +1,11 @@
 # SpExecInputNonQuery Class
-Namespace: **SQLProcTester.Models**
+Namespace: **SQLProcTester.Models**\
+Inherits: [SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput)
 <br/><br/>Input model class used to run Non-Query stored procedures. 
 <br/>Contains all the information required to run a query-type stored procedure and control execution behavior.
 ```C#
-public class SpExecInput
+public class SpExecInputNonQuery
 ``` 
-**Inheritance** ➡ test
 ## Properties
 **ConnectionString** **(String)**\
  The SqlServer database connection string, including database name
