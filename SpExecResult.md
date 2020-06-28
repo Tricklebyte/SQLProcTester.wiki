@@ -1,11 +1,13 @@
-# SpExecInput Class
+# SpExecResult Class
 Namespace: **SQLProcTester.Models**
-<br/><br/>Base class input model used for Query Procedures. 
-<br/>Contains all the information required to run a query-type stored procedure and control execution behavior.
+<br/><br/>Base class results model used for Query Procedures. 
+<br/>Contains execution details and query results
 ```C#
-public class SpExecInput
+public class SpExecResult
 ``` 
 ## Properties
+### Duration (long)
+   The elapsed execution time in milliseconds.  
 **ConnectionString** **(String)**\
  The SqlServer database connection string, including database name
 <br/><br/>
