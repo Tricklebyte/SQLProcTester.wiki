@@ -13,6 +13,11 @@ public class SpExecResult
    If the stored procedure provides a return value, it will be written to ReturnValue field
 <br/><br/>
 **ResultText (string)**\
-   When no errors are present, the ResultText value will be **Success**\
+   When no errors are present, the ResultText value will be set to **"Success"**\
    When errors are present, the ResultText will contain the Error text
 <br/><br/>
+**DbRows(List\<DbRow\>)**\
+   The query results returned from the stored procedure in the form of **DbRow** objects
+## Methods
+**IsEquivalent(SpExecResult)**\
+Comparator method - performs deep compare and generates detailed error messages to ResultText property and the Debug Log
