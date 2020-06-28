@@ -19,6 +19,6 @@ public class SpExecResult
 **DbRows(List\<DbRow\>)**\
    The query results returned from the stored procedure in the form of **DbRow** objects
 ## Methods
-**IsEquivalent(SpExecResult)**\
+### IsEquivalent(SpExecResult)
 Comparator method - performs deep compare and generates detailed error messages to ResultText property and the Debug Log.\
 **NOTE!!!**  Comparison for SpExecResult.Duration passes when actual.Duration is greater than 0 and actual.Duration is **Less Than or Equal To**  expected.Duration. This allows the expected Duration to act as an upper limit for procedure execution time. To disable this check set expected.Duration to 0 or leave it unassigned.
