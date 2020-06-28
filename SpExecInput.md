@@ -1,0 +1,20 @@
+# SpExecInput Class
+Namespace: **SQLProcTester.Models**
+<br/><br/>Base class input model used for Query Procedures. 
+<br/>Contains all the information required to run the stored procedure and control execution behavior.
+```C#
+public class SpExecInput
+```
+<br/><br/> 
+## Properties
+**ConnectionString** **(String)**\
+ The SqlServer database connection string, including database name
+<br/><br/>
+**SpName (String)**\
+ The name of the stored procedure to execute
+<br/><br/>
+**CommandTimeout (int?)**\
+  The wait time (in seconds) before terminating the attempt to execute a command and generating an error
+<br/><br/>
+**SqlParams (List\<SqlParamInput\>)**\
+  
