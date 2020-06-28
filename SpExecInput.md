@@ -1,7 +1,7 @@
 # SpExecInput Class
 Namespace: **SQLProcTester.Models**
-<br/><br/>Base class input model used for Query Procedures. 
-<br/>Contains all the information required to run a query-type stored procedure and control execution behavior.
+<br/><br/>Base class input model used to execute stored procedures. 
+<br/>Contains all the information required to run a stored procedure and control execution behavior.
 ```C#
 public class SpExecInput
 ``` 
