@@ -11,7 +11,6 @@ public class SqlParamInput
 <br/><br/>
 ### Type (String)
  The parameter data type
-<br/><br/>**Acceptable Values:**\
 * BIT
 * CHAR
 * INT
@@ -20,9 +19,6 @@ public class SqlParamInput
 * NCHAR
 * NVARCHAR
 * VARCHAR
-### CommandTimeout (int?)
-   The wait time (in seconds) before terminating the attempt to execute a command and generating an error
-### SqlParams (List\<SqlParamInput\>)**\
-   List of simplified SQL Parameters to be passed to the stored procedure. Will be converted to actual Sql parameters during execution
-
+### Value (String)
+  The value of the parameter in string format
   
