@@ -7,29 +7,12 @@ public class SpExecResult
 ``` 
 ## Properties
 **Duration (long)**\
-   The elapsed execution time in milliseconds.  
+   The elapsed execution time in milliseconds.
 <br/><br/>
-**ConnectionString** **(String)**\
- The SqlServer database connection string, including database name
+**ReturnValue** **(int?)**\
+   If the stored procedure provides a return value, it will be written to ReturnValue field
 <br/><br/>
-**SpName (String)**\
- The name of the stored procedure to execute
+**ResultText (string)**\
+   When no errors are present, the ResultText value will be **Success**\
+   When errors are present, the ResultText will contain the Error text
 <br/><br/>
-**CommandTimeout (int?)**\
-  The wait time (in seconds) before terminating the attempt to execute a command and generating an error
-<br/><br/>
-**SqlParams (List\<[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)\>)**\
-List of simplified SQL Parameters to be passed to the stored procedure. Will be converted to actual Sql parameters during execution
-
-  ## Properties
-**ConnectionString** **(String)**\
- The SqlServer database connection string, including database name
-<br/><br/>
-**SpName (String)**\
- The name of the stored procedure to execute
-<br/><br/>
-**CommandTimeout (int?)**\
-  The wait time (in seconds) before terminating the attempt to execute a command and generating an error
-<br/><br/>
-**SqlParams (List\<[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)\>)**\
-List of simplified SQL Parameters to be passed to the stored procedure. Will be converted to actual Sql parameters during execution
