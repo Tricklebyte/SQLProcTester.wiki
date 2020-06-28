@@ -12,7 +12,8 @@ The results of the query will be assigned to result property **SpExecResultsNonQ
 These results can be compared to expected results to ensure the procedure affected the database correctly.
 <br/><br/>
 **Rollback (bool)**\
- When set to true, all effect of the stored procedure will be rolled back, leaving the database in an unaltered state.
+ When set to true, all effects of the stored procedure will be rolled back, leaving the database in an unaltered state.
 <br/><br/>
+## Methods
 
   
