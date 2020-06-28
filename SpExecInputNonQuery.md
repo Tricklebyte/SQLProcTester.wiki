@@ -14,6 +14,4 @@ These results can be compared to expected results to ensure the procedure affect
 **Rollback (bool)**\
  When set to true, all effects of the stored procedure will be rolled back, leaving the database in an unaltered state.
 <br/><br/>
-## Methods
 
-  
