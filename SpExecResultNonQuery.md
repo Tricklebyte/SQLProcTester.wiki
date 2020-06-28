@@ -10,3 +10,6 @@ public class SpExecResultNonQuery
 When no errors are present, the value will be set to "Success"
 When errors are present, the value will set to the Error text
 
+## Methods
+**IsEquivalent(SpExecResultNonQuery)**\
+Comparator method - calls the base class IsEquivalent(SpExecResult) method, then checks the child properties to deliver a single T/F result
