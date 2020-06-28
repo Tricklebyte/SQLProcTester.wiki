@@ -1,19 +1,30 @@
 # SqlParamInput Class
 Namespace: **SQLProcTester.Models**
-<br/><br/>Simplified SqlParameter info 
+<br/><br/>Simplified Sql Parameter info 
 <br/>Contains all the information required to create SQLCommand.Parameter objects during execution.
 ```C#
 public class SqlParamInput
 ``` 
 ## Properties
-**Name (String)**\
+### Name (String)
  The name of the SqlCommand.Parameter to be created
 <br/><br/>
-**Type (String)**\
+### Type (String)
  The parameter data type
+<br/><br/>**Acceptable Values:**
++ BIT
+* CHAR
+* INT
+* DATETIME
+* DATETIME2
+* NCHAR
+* NVARCHAR
+* VARCHAR
 
+
+<p> Test paragraph<p/>
 <br/><br/>
-**CommandTimeout (int?)**\
+### CommandTimeout (int?)**\
   The wait time (in seconds) before terminating the attempt to execute a command and generating an error
 <br/><br/>
 **SqlParams (List\<SqlParamInput\>)**\
