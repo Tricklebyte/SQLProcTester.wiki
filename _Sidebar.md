@@ -1,7 +1,7 @@
 ### [Home](https://github.com/Tricklebyte/SQLProcTester/wiki)
 ###  QUERY-TYPE PROCEDURES
-#### MODELS
-[DbRow]()
+**MODELS**
+<br/>[DbRow]()
 <br/>[SpExecInput]()
 <br/>[SpExecResult]()
 <br/>[SqlParamInput]()
