@@ -1,9 +1,13 @@
 ### [Home](https://github.com/Tricklebyte/ConfigCore/wiki)
 ### QUERY PROCEDURES
-#### MODELS
-##### DbRow
-##### SpExecInput
-##### SpExecResult
+##### MODELS
+[DbRow]()
+    <br/>[SpExecInput]()
+    <br/>[SpExecResult]()
+<br/>
+#### [SpRunner.ExecProc]()
+
+
 ___
 
 ### NON-QUERY PROCEDURES
