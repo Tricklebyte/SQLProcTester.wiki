@@ -1,9 +1,11 @@
 ### [Home](https://github.com/Tricklebyte/SQLProcTester/wiki)
-### QUERY PROCEDURES
+###  QUERY-TYPE PROCEDURES
 #### MODELS
 [DbRow]()
-    <br/>[SpExecInput]()
-    <br/>[SpExecResult]()
+<br/>[SpExecInput]()
+<br/>[SpExecResult]()
+<br/>[SqlParamInput]()
+
 <br/>
 #### TEST METHOD
 [SpRunner.ExecProc]()
