@@ -1,4 +1,4 @@
-### [Home](https://github.com/Tricklebyte/ConfigCore/wiki)
+### [Home](https://github.com/Tricklebyte/SQLProcTester/wiki)
 ### QUERY PROCEDURES
 #### MODELS
 [DbRow]()
