@@ -2,19 +2,19 @@
 ###  QUERY-TYPE PROCEDURES
 **MODELS**
 <br/>[DbRow]()
+<br/>[SqlParamInput]()
 <br/>[SpExecInput]()
 <br/>[SpExecResult]()
-<br/>[SqlParamInput]()
-
-<br/>
-#### TEST METHOD
-[SpRunner.ExecProc]()
+<br/><br/>
+**TEST METHOD**
+<br/>[SpRunner.ExecProc]()
 ___
 ### NON-QUERY PROCEDURES
-#### MODELS
-[DbRow]()
-    <br/>[SpExecInputNonQuery]()
-    <br/>[SpExecResultNonQuery]()
-<br/>
-#### TEST METHOD
-[SpRunner.ExecProcNonQuery]()
+**MODELS**
+<br/>[DbRow]()
+<br/>[SqlParamInput]()
+<br/>[SpExecInputNonQuery]()
+<br/>[SpExecResultNonQuery]()
+<br/><br/>
+**TEST METHOD**
+<br/>[SpRunner.ExecProcNonQuery]()
