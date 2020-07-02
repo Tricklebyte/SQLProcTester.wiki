@@ -1,5 +1,9 @@
 ### [Home](https://github.com/Tricklebyte/ConfigCore/wiki)
 ### QUERY PROCEDURES
+#### MODELS
+##### DbRow
+##### SpExecInput
+##### SpExecResult
 ___
 
 ### NON-QUERY PROCEDURES
