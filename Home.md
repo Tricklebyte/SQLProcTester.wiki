@@ -7,8 +7,9 @@
 
 ## Static Testing Class **SpRunner** 
 * Executes stored procedures and returns test results 
-* Procedure execution settings may be set the class level, or through input model data.
-* For Query
+* Procedure execution settings may be set using class properties, input model values, or both.
+* For Query-Type Stored Procedures
+   * Result rows for testing are taken directly from the procedure
 
 ### Non-Query Procedures
 * Input models supplies necessary information to run the procedure
