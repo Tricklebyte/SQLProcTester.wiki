@@ -13,7 +13,6 @@ ___
 ### NON-QUERY PROCEDURE TEST
 **TEST METHOD**
 <br/>[SpRunner.RunProcNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcNonQuery)
-
 **MODELS**
 <br/>[DbRow]()
 <br/>[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)
