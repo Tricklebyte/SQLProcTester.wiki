@@ -7,8 +7,7 @@
 <br/>[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)
 <br/>[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput)
 <br/>[SpExecResult]()
-<br/><br/>
-
+<br/>
 ___
 ### NON-QUERY PROCEDURE TEST
 **TEST METHOD**
@@ -18,7 +17,6 @@ ___
 <br/>[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)
 <br/>[SpExecInputNonQuery]()
 <br/>[SpExecResultNonQuery]()
-<br/><br/>
-
+<br/>
 ___
 ### DEMO / TEST SETUP
