@@ -1,6 +1,4 @@
 ### [Home](https://github.com/Tricklebyte/SQLProcTester/wiki)
-###  DEMO / TEST SETUP
-___
 ###  QUERY-TYPE PROCEDURE TEST
 **TEST METHOD**
 <br/>[SpRunner.RunProcQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcQuery)
