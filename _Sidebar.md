@@ -3,7 +3,7 @@
 **MODELS**
 <br/>[DbRow]()
 <br/>[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)
-<br/>[SpExecInput]()
+<br/>[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput)
 <br/>[SpExecResult]()
 <br/><br/>
 **TEST METHOD**
