@@ -5,8 +5,10 @@
 * Supports Query and Non-Query procedures
 * Static methods to execute stored procedures and return test results
 
-## Static Class **SpRunner** has test methods for executing stored procedures and returning test results 
-### SpRunner.RunQUery Proc 
+## Static Testing Class **SpRunner** 
+* Executes stored procedures and returns test results 
+* Procedure execution settings may be set the class level, or through input model data.
+* For Query
 
 ### Non-Query Procedures
 * Input models supplies necessary information to run the procedure
