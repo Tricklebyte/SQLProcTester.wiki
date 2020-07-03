@@ -2,7 +2,7 @@
 ###  QUERY-TYPE PROCEDURES
 **MODELS**
 <br/>[DbRow]()
-<br/>[SqlParamInput]()
+<br/>[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)
 <br/>[SpExecInput]()
 <br/>[SpExecResult]()
 <br/><br/>
@@ -12,7 +12,7 @@ ___
 ### NON-QUERY PROCEDURES
 **MODELS**
 <br/>[DbRow]()
-<br/>[SqlParamInput]()
+<br/>[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)
 <br/>[SpExecInputNonQuery]()
 <br/>[SpExecResultNonQuery]()
 <br/><br/>
