@@ -1,6 +1,7 @@
 ### [Home](https://github.com/Tricklebyte/SQLProcTester/wiki)
 ###  QUERY-TYPE PROCEDURE TEST
-**TEST METHOD**<br/>[SpRunner.RunProcQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcQuery)
+**TEST METHOD**
+<br/>[SpRunner.RunProcQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcQuery)
 **MODELS**
 <br/>[DbRow]()
 <br/>[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)
@@ -10,6 +11,7 @@
 
 ___
 ### NON-QUERY PROCEDURE TEST
+**TEST METHOD**
 <br/>[SpRunner.RunProcNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcNonQuery)
 
 **MODELS**
