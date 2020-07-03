@@ -20,4 +20,4 @@ ___
 <br/>
 ___
 ### DEMO / TEST SETUP
-[SQL Setup Script]()
+[SQL Setup Script](https://github.com/Tricklebyte/SQLProcTester/blob/master/samples/SQL/SetupTestDb.sql)
