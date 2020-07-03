@@ -17,4 +17,4 @@ ___
 <br/>[SpExecResultNonQuery]()
 <br/><br/>
 **TEST METHOD**
-<br/>[SpRunner.RunProcNonQuery]()
+<br/>[SpRunner.RunProcNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcNonQuery)
