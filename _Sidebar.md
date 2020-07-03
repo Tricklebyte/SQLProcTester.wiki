@@ -2,7 +2,7 @@
 ###  QUERY-TYPE PROCEDURE TEST
 **TEST METHOD**
 <br/>[SpRunner.RunProcQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcQuery)
-**MODELS**
+<br/>**MODELS**
 <br/>[DbRow]()
 <br/>[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)
 <br/>[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput)
