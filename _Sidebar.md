@@ -7,7 +7,7 @@
 <br/>[SpExecResult]()
 <br/><br/>
 **TEST METHOD**
-<br/>[SpRunner.ExecProc]()
+<br/>[SpRunner.RunProcQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcQuery)
 ___
 ### NON-QUERY PROCEDURES
 **MODELS**
