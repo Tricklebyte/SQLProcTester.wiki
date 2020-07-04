@@ -3,7 +3,7 @@
 **TEST METHOD**
 <br/>[SpRunner.RunProcQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcQuery)
 <br/>**MODELS**
-<br/>[DbRow]()
+<br/>[DbRow](https://github.com/Tricklebyte/SQLProcTester/wiki/DbRow)
 <br/>[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)
 <br/>[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput)
 <br/>[SpExecResult]()
@@ -13,7 +13,7 @@ ___
 **TEST METHOD**
 <br/>[SpRunner.RunProcNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcNonQuery)
 **MODELS**
-<br/>[DbRow]()
+<br/>[DbRow](https://github.com/Tricklebyte/SQLProcTester/wiki/DbRow)
 <br/>[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)
 <br/>[SpExecInputNonQuery]()
 <br/>[SpExecResultNonQuery]()
