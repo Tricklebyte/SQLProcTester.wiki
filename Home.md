@@ -10,7 +10,7 @@
 * Procedure execution settings may be set using class properties, test method input values, or both.
 * Commit or Rollback the effects of the stored procedure
 
-### Query-Type Stored Procedures [SpRunner.RunQueryProc]()
+### Query-Type Stored Procedures [SpRunner.RunProcQuery]()
 * Executes a Db Reader and returns procedure results for test verification
 
 ### Non-Query Procedures - [SpRunner.RunProcNonQuery]()
