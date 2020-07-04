@@ -11,12 +11,9 @@
 * Commit or Rollback the effects of the stored procedure
 
 ### Query-Type Stored Procedures [SpRunner.RunQueryProc]()
-Executes a Db Reader and returns procedure results for test verification
+* Executes a Db Reader and returns procedure results for test verification
 
 ### Non-Query Procedures - [SpRunner.RunProcNonQuery]()
-ExecuteNonQuery method is run first
-Optionally executes secondary SQL statement to test database state after the procedure has run
+* ExecuteNonQuery method is first used to execute the procedure under test
+* Optionally executes secondary SQL test query after the procedure has run to return results for test verification
 
-
-* SQL test statement is run after the procedure is executed to verify the db state
-* Result model contains procedure execution details and test sql result rows
