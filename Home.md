@@ -8,16 +8,14 @@
 ## Static Testing Class **SpRunner** 
 * Executes stored procedures and returns test results 
 * Procedure execution settings may be set using class properties, test method input values, or both.
-* Rollback and Commit options are supported
+* Commit or Rollback the effects of the stored procedure
 
 ### Query-Type Stored Procedures [SpRunner.RunQueryProc]()
-   * Result rows for testing are taken directly from the procedure output
-* For Non-Query Stored Procedures
-   * Result rows for testing are generated from user-supplied sql text.
-* Supports Rollback or Commit options when executing Stored Procedures
+Executes a Db Reader and returns procedure results for test verification
 
 ### Non-Query Procedures - [SpRunner.RunProcNonQuery]()
-* Input models supplies necessary information to run the procedure
+ExecuteNonQuery method is run first
+Optionally executes secondary SQL statement to test database state after the procedure has run
 
 
 * SQL test statement is run after the procedure is executed to verify the db state
