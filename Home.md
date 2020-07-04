@@ -10,10 +10,10 @@
 * Procedure execution settings may be set using class properties, test method input values, or both.
 * Commit or Rollback the effects of the stored procedure
 
-### Query-Type Stored Procedures [SpRunner.RunProcQuery]()
+### Query-Type Stored Procedures [SpRunner.RunProcQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcQuery)
 * Executes a Db Reader and returns procedure results for test verification
 
-### Non-Query Procedures - [SpRunner.RunProcNonQuery]()
+### Non-Query Procedures - [SpRunner.RunProcNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcNonQuery)
 * ExecuteNonQuery method is first used to execute the procedure under test
 * Optionally executes secondary SQL test query after the procedure has run to return results for test verification
 
