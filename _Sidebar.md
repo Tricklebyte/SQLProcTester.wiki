@@ -4,14 +4,14 @@
 <br/>[DbRow](https://github.com/Tricklebyte/SQLProcTester/wiki/DbRow)
 <br/>[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)
 
-###  RUN PROCEDURE QUERY TEST METHOD
+###  RUN PROCEDURE QUERY TEST 
 [SpRunner.RunProcQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcQuery)\
 **MODELS**\
 <br/>[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput)
 <br/>[SpExecResult]()
 <br/>
 ___
-### NON-QUERY PROCEDURE TEST
+### RUN PROCEDURE NON-QUERY TEST
 **TEST METHOD**
 <br/>[SpRunner.RunProcNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcNonQuery)
 **MODELS**
