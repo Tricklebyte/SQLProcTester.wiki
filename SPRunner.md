@@ -18,7 +18,7 @@ The SqlServer database connection string, including database name
 
 ##  Methods
 ### RunProcQuery
-(SpRunner.SpRunProcQuery]()
+[SpRunner.SpRunProcQuery]()
 
 
 
