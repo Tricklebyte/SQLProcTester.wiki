@@ -5,8 +5,8 @@
 <br/>[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)
 
 ###  RUN PROCEDURE QUERY TEST METHOD
-<br/>[SpRunner.RunProcQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcQuery)
-<br/>**MODELS**
+[SpRunner.RunProcQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcQuery)\
+**MODELS**\
 <br/>[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput)
 <br/>[SpExecResult]()
 <br/>
