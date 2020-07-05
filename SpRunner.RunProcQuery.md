@@ -71,9 +71,9 @@ public SpTests()
 }
 ```
 
-### Create the Expected Model for the first test (ARRANGE)
-**The expected model will mimic the actual result of the SpSqlClient.Execute Method.**
-<br/> The example test uses a Json file to create the expected **SpExecResult** model
+### Create the Expected Model for the first test 
+**The expected model will be used to verify the result of the SpRunner.RunProcQuery Method.**
+<br/> The example test creates the expected **SpExecResult** model from the following json:
 ```json
 <br/> {
   "Duration": 6500000,
