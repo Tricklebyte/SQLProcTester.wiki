@@ -26,7 +26,7 @@ Input model settings have precedence and override class level properties when bo
 <Br/> Execution Result Model Comparator Method 
 * **IsEquivalent(SpExecResult) : bool** - - Performs deep compare for easy test assertions.  
    * **Requirement** - DbRows and DbFields must be in the same order in the actual and expected models
-   * **Note** - IsEquivalent will return false when expected.Duration is *greater than* zero and actual.Duration is *greater than* expected.Duration. Thus, expected.Duration behaves as an upper limit for procedure performance testing. Set expected.Duration to 0 to disable the expected.Duration check.
+   * **Note** - IsEquivalent will return false when expected.Duration is *greater than* zero and actual.Duration is *greater than* expected.Duration. In this way, the Duration behaves as an upper limit for procedure performance testing. Set expected.Duration to 0 to disable this check.
 
 ## Example 
 The example is an XUnit Test project created in Visual Studio 2019
