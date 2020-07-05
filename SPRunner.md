@@ -8,7 +8,7 @@ public static class SpRunner
 ``` 
 ## Properties
 ### ConnectionString (String)
-    The SqlServer database connection string, including database name
+The SqlServer database connection string, including database name
 ### SpName (String)
     The name of the stored procedure to execute
 ### CommandTimeout (int?)**\
