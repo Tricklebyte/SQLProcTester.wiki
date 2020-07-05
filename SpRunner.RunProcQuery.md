@@ -22,11 +22,11 @@ Input model settings have precedence and override class level properties when bo
 * **Duration : long** - Elapsed time of execution (milliseconds)
 * **ReturnValue : int** - Will be the returnValue for query procedures, and the number of rows affected for non-query procedures.
 * **ResultText : string** - Execution information written by SpSqlClient including error info.
-* **DBRows : List\<[DbRow](https://github.com/Tricklebyte/SQLProcTester/wiki/DbRow)>** - Each DBRow model represents one row of data returned from a procedure that queries data
+* **DBRows : List\<[DbRow](https://github.com/Tricklebyte/SQLProcTester/wiki/DbRow)>** - Each DBRow model represents one row of data returned from the stored procedure's SELECT statement
 <Br/> Execution Result Model Comparator Method 
-* **IsEquivalent(SpExecResult) : bool** - - Performs deep compare for easy test assertions.  
+* **IsEquivalent(SpExecResult) : bool** - Performs deep compare for easy test assertions.  
    * **Requirement** - DbRows and DbFields must be in the same order in the actual and expected models
-   * **Note** - IsEquivalent will return false when expected.Duration is *greater than* zero and actual.Duration is *greater than* expected.Duration. In this way, the Duration behaves as an upper limit for procedure performance testing. Set expected.Duration to 0 to disable this check.
+   * **Note** - IsEquivalent will return false when expected.Duration is *greater than* zero and actual.Duration is *greater than* expected.Duration. In this way, Duration behaves as an upper limit for procedure performance testing. Set expected.Duration to 0 to disable this check.
 
 ## Example 
 The example is an XUnit Test project created in Visual Studio 2019
