@@ -16,9 +16,9 @@ Input model settings have precedence and override class level properties when bo
 * **SqlParams (List\<[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)>)**  - list of simplified SQL parameters. Will be converted to full SQL Parameter objects during Execute. 
 
 
-## Execution Result Model
-Execution Result Model Properties - Contains execution information and row results when applicable
-[SpExecResult](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResult)
+## Execution Result
+[SpExecResult](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResult)\
+Execution Result Model Properties - Contains execution information and row results when applicable\
 
 * **Duration : long** - Elapsed time of execution (milliseconds)
 * **ReturnValue : int** - Will be the returnValue for query procedures, and the number of rows affected for non-query procedures.
