@@ -13,5 +13,5 @@ All execution Settings may be set at the SpRunner Class level or input model [SQ
 * **ConnectionString (string)** - the connection string to the SQL Server database containing the stored procedure under test
 * **CommandTImeout (int)** - the number of seconds to wait before terminating the attempt to execute a command (0=infinite)
 * **SPName (string)** - the name of the stored procedure to run.
-* **SqlParams (List\<[SqlParamInput]()>)**  - list of simplified SQL parameters. Will be converted to full SQL Parameter objects during Execute. 
+* **SqlParams (List\<[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)>)**  - list of simplified SQL parameters. Will be converted to full SQL Parameter objects during Execute. 
 
