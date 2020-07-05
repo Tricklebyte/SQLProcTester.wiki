@@ -25,7 +25,7 @@ public static SpExecResult RunProcQuery(SpExecInput input)
 * **DBRows : List\<[DbRow](https://github.com/Tricklebyte/SQLProcTester/wiki/DbRow)>** - Each DBRow model represents one row of data returned from a procedure that queries data
 <Br/> Execution Result Model Comparator Method 
 * **IsEquivalent(SpExecResult) : bool** - - Performs deep compare for easy test assertions.  
-   * DbRows and DbFields must be in the same order in the actual and expected models
+   * **Requirement** - DbRows and DbFields must be in the same order in the actual and expected models
    * **Note** - IsEquivalent will return false when expected.Duration is *greater than* zero and actual.Duration is *greater than* expected.Duration. Thus, expected.Duration to behaves as an upper limit for procedure performance testing. Set expected.Duration to 0 to avoid this check.
 
 
