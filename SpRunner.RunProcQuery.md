@@ -26,6 +26,6 @@ public static SpExecResult RunProcQuery(SpExecInput input)
 <Br/> Execution Result Model Comparator Method 
 * **IsEquivalent(SpExecResult) : bool** - - Performs deep compare for easy test assertions.  
    * DbRows and DbFields must be in the same order in the actual and expected models
-   * **Note - IsEquivalent will return false when expected.Duration is *greater than* zero and actual.Duration is *greater than* expected.Duration.** Set expected.Duration to 0 to avoid this check.
+   * **Note** - IsEquivalent will return false when expected.Duration is *greater than* zero and actual.Duration is *greater than* expected.Duration. Thus, expected.Duration to behaves as an upper limit for procedure performance testing. Set expected.Duration to 0 to avoid this check.
 
 
