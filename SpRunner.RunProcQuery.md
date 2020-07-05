@@ -142,9 +142,9 @@ public SpTests()
        // SpExecOutput.IsEquivalent method performs deep compare and generates detailed error messages to ResultText property and the Debug Log
        // NOTE!!!  
        // Comparison for SpExecResult.Duration passes when expected Duration is greater than 0 and actual.Duration IS LESS THAN OR EQUAL TO expected.Duration
-            /// To disable this check set expected.Duration to 0
-            /// 
-            Assert.True(actual.IsEquivalent(expected));
-        }
+       // To disable this check set expected.Duration to 0
+       // 
+       Assert.True(actual.IsEquivalent(expected));
+   }
 ```
 
