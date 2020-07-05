@@ -7,9 +7,9 @@ public static SpExecResult RunProcQuery(SpExecInput input)
 ```
 
 ## Execution Input
+[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput)
 All execution Settings may be set at the SpRunner Class level or input model.\
 Input model settings have precedence and override class level properties when both are present.\
-[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput)
 * **ConnectionString (string)** - the connection string to the SQL Server database containing the stored procedure under test
 * **CommandTImeout (int)** - the number of seconds to wait before terminating the attempt to execute a command (0=infinite)
 * **SPName (string)** - the name of the stored procedure to run.
@@ -17,7 +17,7 @@ Input model settings have precedence and override class level properties when bo
 
 
 ## Execution Result Model
- [SQLProcTester.SpExecResult]()
+[SQLProcTester.SpExecResult]()
 <br/> Execution Result Model Properties - Contains execution information and row results when applicable
 * **Duration : long** - Elapsed time of execution (milliseconds)
 * **ReturnValue : int** - Will be the returnValue for query procedures, and the number of rows affected for non-query procedures.
