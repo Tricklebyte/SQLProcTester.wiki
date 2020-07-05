@@ -1,7 +1,8 @@
 # SpRunner Class
 Namespace: **SQLProcTester**
 <br/><br/>Contains Properties and Methods used to execute Stored Procedures and return execution results.
-<br/>
+<br/> Execution Settings may be set using the Class Properties and can be overridden on a per-test basis by input model values.
+
 ```C#
 public static class SpRunner
 ``` 
@@ -16,4 +17,9 @@ public static class SpRunner
     List of simplified SQL Parameters to be passed to the stored procedure. Will be converted to actual Sql parameters during execut
 
 ##  Methods
-### 
+### [RunProcQuery]()
+```c# 
+        public static SpExecResult RunProcQuery(SpExecInput input)
+```
+
+### RunProcNonQuery
