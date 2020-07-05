@@ -46,7 +46,7 @@ Here in our example we are going to set the connection string at the Class Level
 public SpTests()
         {
             // Same connection string for all tests, overidden from input model
-            SqlSpClient.ConnectionString = "Server=(localdb)\\MSSQLLocalDB;Database=SqlProcTest;Trusted_Connection=True;MultipleActiveResultSets=true";
+            SpRunner.ConnectionString = "Server=(localdb)\\MSSQLLocalDB;Database=SqlProcTest;Trusted_Connection=True;MultipleActiveResultSets=true";
         }
 ```
 
