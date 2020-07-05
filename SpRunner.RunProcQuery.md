@@ -125,23 +125,23 @@ public SpTests()
 
 ```c#
  [InlineData("Query\\spGetById", "1")]
-        public void ExecuteGood(string testPath, string testCase)
-        {
-            //ARRANGE
-              // Create the input model
-            var input = JsonConvert.DeserializeObject<SpExecInput>(File.ReadAllText($"{testPath}\\input{testCase}.json"));
+ public void ExecuteGood(string testPath, string testCase)
+    {
+       //ARRANGE =========================================
+       // Create the input model
+       var input = JsonConvert.DeserializeObject<SpExecInput>(File.ReadAllText($"{testPath}\\input{testCase}.json"));
            
-              // Create the expected model
-            var expected = JsonConvert.DeserializeObject<SpExecResult>(File.ReadAllText($"{basePath}\\{procedure}\\expected{testCase}.json"));
+       // Create the expected model
+       var expected = JsonConvert.DeserializeObject<SpExecResult>(File.ReadAllText($"{basePath}\\{procedure}\\expected{testCase}.json"));
 
-            //ACT
-            // execute the test method
-            SpExecResult actual = SqlSpClient.Execute(input);
+       //ACT =============================================
+       // execute the test method
+       SpExecResult actual = SqlSpClient.Execute(input);
 
-            //ASSERT
-            /// SpExecOutput.IsEquivalent method performs deep compare and generates detailed error messages to ResultText property and the Debug Log
-            /// NOTE!!!  
-            /// Comparison for SpExecResult.Duration passes when expected Duration is greater than 0 and actual.Duration IS LESS THAN OR EQUAL TO expected.Duration
+       //ASSERT ===========================================
+       // SpExecOutput.IsEquivalent method performs deep compare and generates detailed error messages to ResultText property and the Debug Log
+       // NOTE!!!  
+       // Comparison for SpExecResult.Duration passes when expected Duration is greater than 0 and actual.Duration IS LESS THAN OR EQUAL TO expected.Duration
             /// To disable this check set expected.Duration to 0
             /// 
             Assert.True(actual.IsEquivalent(expected));
