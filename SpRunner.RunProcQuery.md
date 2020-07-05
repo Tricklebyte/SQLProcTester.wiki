@@ -7,7 +7,7 @@ public static SpExecResult RunProcQuery(SpExecInput input)
 ```
 
 ## Execution Input
-[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput)
+[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput)\
 All execution Settings may be set at the SpRunner Class level or input model.\
 Input model settings have precedence and override class level properties when both are present.\
 * **ConnectionString (string)** - the connection string to the SQL Server database containing the stored procedure under test
