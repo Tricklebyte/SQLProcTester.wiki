@@ -51,8 +51,8 @@ public SpTests()
         }
 ```
 
-### Create the Input Model for the first test (ARRANGE)
-**The input model contains the data required to execute the stored procedure (except for the ConnectionString which has already been globally set in the Constructor).**
+### Create the Input Model for the first test 
+**The input model contains the data required to execute the stored procedure (except for the ConnectionString which has already been set in the Constructor of the test class).**
 <br/> The example test uses a Json file to create the **SpExecInput** input model. 
 <br/> It supplies input values for the stored procedure name and parameters.
 <br/>  The json below will execute a stored procedure named **spGetById**
