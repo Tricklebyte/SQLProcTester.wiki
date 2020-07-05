@@ -17,8 +17,9 @@ Input model settings have precedence and override class level properties when bo
 
 
 ## Execution Result Model
+Execution Result Model Properties - Contains execution information and row results when applicable
 [SpExecResult](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResult)
-<br/> Execution Result Model Properties - Contains execution information and row results when applicable
+
 * **Duration : long** - Elapsed time of execution (milliseconds)
 * **ReturnValue : int** - Will be the returnValue for query procedures, and the number of rows affected for non-query procedures.
 * **ResultText : string** - Execution information written by SpSqlClient including error info.
@@ -29,10 +30,10 @@ Input model settings have precedence and override class level properties when bo
    * **Note** - IsEquivalent will return false when expected.Duration is *greater than* zero and actual.Duration is *greater than* expected.Duration. In this way, Duration behaves as an upper limit for procedure performance testing. Set expected.Duration to 0 to disable this check.
 
 ## Example 
-The example is an XUnit Test project created in Visual Studio 2019
+The example uses an XUnit Test project created in Visual Studio 2019
 
 ### Setup Demo Database
-Example table, data, and stored procedures are provided in SQL Script [SQLProcTester-Sample.sql]
+Example SQL table, data, and stored procedures are provided in SQL Script [SQLProcTester-Sample.sql]
 (https://github.com/Tricklebyte/SQLProcTester/blob/master/samples/SQL/SQLProcTester-Sample.sql) in the samples\SQL folder.
 <br/> Run this script on an existing SQL Server database to set up the sample stored procedures for the unit tests and examples
 
