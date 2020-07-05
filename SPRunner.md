@@ -17,9 +17,10 @@ public static class SpRunner
     List of simplified SQL Parameters to be passed to the stored procedure. Will be converted to actual Sql parameters during execut
 
 ##  Methods
-### [RunProcQuery]()
-```c# 
-        public static SpExecResult RunProcQuery(SpExecInput input)
-```
+### RunProcQuery
+(SpRunner.SpRunProcQuery]()
+
+
+
 
 ### RunProcNonQuery
