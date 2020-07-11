@@ -1,12 +1,16 @@
 ### [Home](https://github.com/Tricklebyte/SQLProcTester/wiki)
 ### SpRunner Static Test Class
 [SQLProcTester.SpRunner](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner)
+
+<br/>**SHARED MODELS**
+<br/>[DbRow](https://github.com/Tricklebyte/SQLProcTester/wiki/DbRow)
+<br/>[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)
+___
 ###  RUN PROCEDURE QUERY TEST 
 **TEST METHOD**
 <br/>[SpRunner.RunProcQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcQuery)
 <br/>**MODELS**
-<br/>[DbRow](https://github.com/Tricklebyte/SQLProcTester/wiki/DbRow)
-<br/>[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)
+
 <br/>[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput)
 <br/>[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResult)
 <br/>[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInputNonQuery)
