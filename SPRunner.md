@@ -18,7 +18,7 @@ The SqlServer database connection string, including database name
 
 ##  Methods
 ### Run Procedure - Query
-[SpRunner.SpRunProcQuery]()
+[SpRunner.SpRunProcQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcQuery)
 
 ### Run Procedure - Non-Query
-[SpRunner.SpRunProcNonQuery]()
+[SpRunner.SpRunProcNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcNonQuery)
