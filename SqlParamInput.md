@@ -13,9 +13,9 @@ public class SqlParamInput
  The parameter data type
 * BIT
 * CHAR
-* INT
 * DATETIME
 * DATETIME2
+* INT
 * NCHAR
 * NVARCHAR
 * VARCHAR
