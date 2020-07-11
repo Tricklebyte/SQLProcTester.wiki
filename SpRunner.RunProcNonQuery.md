@@ -1,4 +1,4 @@
-# SpRunner.RunProcNonQuery Method
+# SpRunner.RunProcNonQuery Method  *Documentation in Progress*
 Executes a non-query stored procedure
 <br/>Returns a result model for test verification
 
@@ -8,22 +8,26 @@ public static SpExecResult RunProcNonQuery(SpExecInputNonQuery input)
 
 ## Execution Input
 [SpExecInputNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInputNonQuery)\
-Base execution Settings may be set at the SpRunner Class level or input model.
+Base execution Settings are inherited from [SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput) and may be set at the SpRunner Class level or input model.
 * **ConnectionString (string)** - the connection string to the SQL Server database containing the stored procedure under test
 * **CommandTImeout (int)** - the number of seconds to wait before terminating the attempt to execute a command (0=infinite)
 * **SPName (string)** - the name of the stored procedure to run.
 * **SqlParams (List\<[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)>)**  - list of simplified SQL parameters. Will be converted to full SQL Parameter objects during Execute.\ 
 Input model settings have precedence and override class level properties when both are present.
 
-<br/> Non-Query specific fields are set only from the input model:
-
-* **Rollback (bool)** - 
-* **PostInspectSql (string)**
+Non-Query specific fields are set only from the input model:
+* **PostInspectSql** **(string)**\
+The Sql Text that will be executed after the stored procedure has successfully completed.\
+The results of the query will be assigned to result property **DbRows**\
+These results can be compared to expected results to ensure the procedure affected the database correctly.
+* **Rollback (bool)**\
+ When set to true, all effects of the stored procedure will be rolled back, leaving the database in an unaltered state.
+<br/><br/>
 
 ## Execution Result
-[SpExecResult](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResult)\
-Execution Result Model Properties - Contains execution information and row results when applicable\
-
+[SpExecResultNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResultNonQuery)\
+Execution Result Model Properties - Contains execution information and row results when applicable.\
+Base execution result Properties - *inherited from **SpExecResult***
 * **Duration : long** - Elapsed time of execution (milliseconds)
 * **ReturnValue : int** - Will be the returnValue for query procedures, and the number of rows affected for non-query procedures.
 * **ResultText : string** - Execution information written by SpSqlClient including error info.
