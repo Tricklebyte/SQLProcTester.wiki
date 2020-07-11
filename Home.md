@@ -5,7 +5,7 @@
 * Supports Query and Non-Query procedures
 * Static methods to execute stored procedures and return test results
 
-## Static Testing Class **SpRunner** 
+## Static Testing Class **[SpRunner](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner)** 
 * Executes stored procedures and returns test results 
 * Procedure execution settings may be set using class properties, test method input values, or both.
 * Commit or Rollback the effects of the stored procedure
