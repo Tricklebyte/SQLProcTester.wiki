@@ -7,25 +7,17 @@
 <br/>[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)
 ___
 ###  RUN PROCEDURE QUERY TEST 
-**TEST METHOD**
-<br/>[SpRunner.RunProcQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcQuery)
-<br/>**MODELS**
+[SpRunner.RunProcQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcQuery)
 
+**QUERY MODELS**\
 <br/>[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput)
-<br/>[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResult)
-<br/>[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInputNonQuery)
-<br/>[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResultNonQuery)
-
-
-**MODELS**\
-<br/>[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput)
-<br/>[SpExecResult]()
+<br/>[SpExecResult](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResult)
 <br/>
 ___
 ### RUN PROCEDURE NON-QUERY TEST
 **TEST METHOD**
 <br/>[SpRunner.RunProcNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcNonQuery)
-**MODELS**
+**NON-QUERY MODELS**
 <br/>[SpExecInputNonQuery]()
 <br/>[SpExecResultNonQuery]()
 <br/>
