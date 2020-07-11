@@ -17,10 +17,8 @@ The SqlServer database connection string, including database name
     List of simplified SQL Parameters to be passed to the stored procedure. (Will be converted to actual SqlCommandParameters during execution)
 
 ##  Methods
-### RunProcQuery
+### Run Procedure - Query
 [SpRunner.SpRunProcQuery]()
 
-
-
-
-### RunProcNonQuery
+### Run Procedure - Non-Query
+[SpRunner.SpRunProcNonQuery]()
