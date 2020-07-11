@@ -1,5 +1,6 @@
 ### [Home](https://github.com/Tricklebyte/SQLProcTester/wiki)
 ### SpRunner Static Test Class
+[SQLProcTester.SpRunner](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner)
 ###  RUN PROCEDURE QUERY TEST 
 **TEST METHOD**
 <br/>[SpRunner.RunProcQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcQuery)
