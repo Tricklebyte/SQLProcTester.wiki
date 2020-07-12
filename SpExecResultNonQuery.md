@@ -3,7 +3,7 @@ Namespace: **SQLProcTester.Models**\
 Inherits: [SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResult)
 <br/><br/>Child class contains the additional result fields required for Non-Query stored procedures.
 ```C#
-public class SpExecResultNonQuery
+public class SpExecResultNonQuery : SpExecResult
 ``` 
 ## Properties
 **PostInspectResultText** **(string)**\
