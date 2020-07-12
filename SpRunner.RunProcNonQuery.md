@@ -8,21 +8,10 @@ public static SpExecResult RunProcNonQuery(SpExecInputNonQuery input)
 
 ## Execution Input
 [SpExecInputNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInputNonQuery)\
-Base execution Settings are inherited from [SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput) and may be set at the SpRunner Class level or input model.
-* **ConnectionString (string)** - the connection string to the SQL Server database containing the stored procedure under test
-* **CommandTImeout (int)** - the number of seconds to wait before terminating the attempt to execute a command (0=infinite)
-* **SPName (string)** - the name of the stored procedure to run.
-* **SqlParams (List\<[SqlParamInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SqlParamInput)>)**  - list of simplified SQL parameters. Will be converted to full SQL Parameter objects during Execute.\ 
-Input model settings have precedence and override class level properties when both are present.
+Base execution Settings are inherited from [SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput) and may be set at the SpRunner Class level or input model.\
+Input model settings have precedence and override class level properties when both are present.\
+Non-Query specific fields are set only from the input model.\
 
-Non-Query specific fields are set only from the input model:
-* **PostInspectSql** **(string)**\
-The Sql Text that will be executed after the stored procedure has successfully completed.\
-The results of the query will be assigned to result property **DbRows**\
-These results can be compared to expected results to ensure the procedure affected the database correctly.
-* **Rollback (bool)**\
- When set to true, all effects of the stored procedure will be rolled back, leaving the database in an unaltered state.
-<br/><br/>
 
 ## Execution Result
 [SpExecResultNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResultNonQuery)\
