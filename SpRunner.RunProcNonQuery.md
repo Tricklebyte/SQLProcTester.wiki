@@ -40,9 +40,9 @@ public SpTests()
         }
 ```
 
-### Create the Input Model for the test 
+### 3.) Create the Input Model for the test 
 **The input model contains the data required to execute the stored procedure (except for the ConnectionString which has already been set in the Constructor of the test class).**
-<br/> The example test uses a Json file to create the **SpExecInputNonQuery** input model. 
+<br/> The example test uses a Json file to create the [SpExecInputNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInputNonQuery) input model. 
 <br/> It supplies input values for the stored procedure name, parameters, PostInspectSql, and Rollback setting.
 <br/>  The json below will execute a stored procedure named **spDeleteById**
 <br/>  The Stored Procedure will be executed with a single parameter of type **int**, with the name **id**, and the value **1** 
@@ -64,7 +64,7 @@ public SpTests()
 }
 ```
 
-### Create the Expected Model for the first test 
+### 4.) Create the Expected Model for the first test 
 **The expected model will be used to verify the result of the SpRunner.DeleteById Method.**
 
 <br/> The example test creates the expected **SpExecResult** model from the following json:
@@ -80,8 +80,22 @@ public SpTests()
       }
   ]
 }
+
 ```
 for Db row results, see test file [Expected Json](https://github.com/Tricklebyte/SQLProcTester/blob/master/test/TestCases/SpRunner/RunProcNonQuery/Good/Rollback/spDeleteById/expected1.json)
+
+
+```
+### 5.) Execute Test Method
+```c#
+ SpExecResult actual = SqlSpClient.Execute(input);
+```
+
+### 6.) Assert results using the  [IsEquivalent](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResult#isequivalentspexecresult) comparator method
+
+```c#
+Assert.True(actual.IsEquivalent(expected));
+```
 ### Complete Test Method
 
 ```c#
