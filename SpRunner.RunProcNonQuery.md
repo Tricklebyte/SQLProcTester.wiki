@@ -42,13 +42,13 @@ public SpTests()
         }
 ```
 
-### Create the Input Model for the first test 
+### Create the Input Model for the test 
 **The input model contains the data required to execute the stored procedure (except for the ConnectionString which has already been set in the Constructor of the test class).**
 <br/> The example test uses a Json file to create the **SpExecInputNonQuery** input model. 
 <br/> It supplies input values for the stored procedure name, parameters, PostInspectSql, and Rollback setting.
 <br/>  The json below will execute a stored procedure named **spDeleteById**
 <br/>  The Stored Procedure will be executed with a single parameter of type **int**, with the name **id**, and the value **1** 
-<br/>  The PostInspectSql statement will select all rows from the table for test verification
+<br/>  After the procedure is executed, the PostInspectSql statement will select all rows from the table for test verification
 <br/>  The effects of the stored procedure will be rolled back after the PostInspectSql script has run
 
 ```json
@@ -102,10 +102,8 @@ for Db row results, see test file [Expected Json](https://github.com/Tricklebyte
        SpExecResult actual = SqlSpClient.ExecuteNonQuery(input);
 
        //ASSERT ===========================================
-       // SpExecOutput.IsEquivalent method performs deep compare and generates detailed error messages to ResultText property and the Debug Log
-       // NOTE!!!  
-       // Comparison for SpExecResult.Duration passes when expected Duration is greater than 0 and actual.Duration IS LESS THAN OR EQUAL TO expected.Duration
-       // To disable this check set expected.Duration to 0
+       // [IsEquivalent]() method performs deep compare and generates detailed error messages to ResultText property and the Debug Log
+       
        // 
        Assert.True(actual.IsEquivalent(expected));
    }
