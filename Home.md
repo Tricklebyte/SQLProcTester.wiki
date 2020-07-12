@@ -13,7 +13,7 @@
 ### Query-Type Stored Procedures [SpRunner.RunProcQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcQuery)
 * Executes a Db Reader and returns procedure results for test verification
 
-### Non-Query Procedures - [SpRunner.RunProcNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcNonQuery)
+### Non-Query Stored Procedures - [SpRunner.RunProcNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcNonQuery)
 * ExecuteNonQuery method is first used to execute the procedure under test
 * Optionally executes secondary SQL test query after the procedure has run to return results for test verification
 
