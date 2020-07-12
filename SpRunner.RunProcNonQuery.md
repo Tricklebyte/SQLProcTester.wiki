@@ -71,22 +71,23 @@ public SpTests()
 
 <br/> The example test creates the expected **SpExecResult** model from the following json:
 ```json
-<br/> {
+{
   "Duration": 6500000,
   "ReturnValue": 0,
   "ResultText": null,
   "RowsAffected": null,
   "DbRows": [
-         .../ for Db row results, see test file [Expected Json](https://github.com/Tricklebyte/SQLProcTester/blob/master/test/TestCases/SpRunner/RunProcNonQuery/Good/Rollback/spDeleteById/expected1.json)
-           ]
-    }
+        ...
+            ]
+      }
   ]
 }
 ```
+for Db row results, see test file [Expected Json](https://github.com/Tricklebyte/SQLProcTester/blob/master/test/TestCases/SpRunner/RunProcNonQuery/Good/Rollback/spDeleteById/expected1.json)
 ### Complete Test Method
 
 ```c#
- [InlineData("Query\\spGetById", "1")]
+ [InlineData("Query\\spDeleteById", "1")]
  public void ExecuteGood(string testPath, string testCase)
     {
        //ARRANGE =========================================
@@ -98,7 +99,7 @@ public SpTests()
 
        //ACT =============================================
        // execute the test method
-       SpExecResult actual = SqlSpClient.Execute(input);
+       SpExecResult actual = SqlSpClient.ExecuteNonQuery(input);
 
        //ASSERT ===========================================
        // SpExecOutput.IsEquivalent method performs deep compare and generates detailed error messages to ResultText property and the Debug Log
