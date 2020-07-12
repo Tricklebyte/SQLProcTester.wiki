@@ -21,5 +21,4 @@ public class SpExecResult
 ## Methods
 ### IsEquivalent(SpExecResult)
 Comparator method - performs deep compare and generates detailed error messages to the ResultText property and the Debug Log.\
-**NOTE:** Comparison for SpExecResult.Duration passes when **actual.Duration** is *Less Than or Equal To*  **expected.Duration** and **expected.Duration** is greater than 0.\
-This allows the expected Duration to act as an upper limit for procedure execution time. To disable this check set expected.Duration to 0 or leave it unassigned.
+**NOTE:** Comparison for SpExecResult.Duration passes when **actual.Duration** is *Less Than or Equal To*  **expected.Duration** and **expected.Duration** is greater than 0. This allows the expected Duration to function as an upper limit for procedure execution time. To disable this check set expected.Duration to 0 or leave it unassigned.
