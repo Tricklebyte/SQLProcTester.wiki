@@ -125,7 +125,8 @@ public SpTests()
  SpExecResult actual = SqlSpClient.Execute(input);
 ```
 
-### 5.) Assert results using comparator method [SpExecResultNonQuery.IsEquivalent]() 
+### 6.) Assert results using the  [IsEquivalent](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResult#isequivalentspexecresult) comparator method
+
 ```c#
 Assert.True(actual.IsEquivalent(expected));
 ```
