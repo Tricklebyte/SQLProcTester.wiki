@@ -1,4 +1,4 @@
-# SpRunner.RunProcNonQuery Method  <br/>*Documentation in Progress*
+# SpRunner.RunProcNonQuery Method 
 Executes a non-query stored procedure
 <br/>Returns a result model for test verification
 
