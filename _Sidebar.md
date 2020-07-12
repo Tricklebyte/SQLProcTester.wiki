@@ -21,6 +21,3 @@ ___
 <br/>[SpExecInputNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInputNonQuery)
 <br/>[SpExecResultNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResultNonQuery)
 <br/>
-___
-### DEMO / TEST SETUP
-[SQL Setup Script](https://github.com/Tricklebyte/SQLProcTester/blob/master/samples/SQL/SetupTestDb.sql)
