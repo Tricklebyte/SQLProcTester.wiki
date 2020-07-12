@@ -32,12 +32,11 @@ Execution Result Model Properties - Contains execution information and row resul
 ## Example 
 The example uses an XUnit Test project created in Visual Studio 2019
 
-### Setup Demo Database
-Example SQL table, data, and stored procedures are provided in SQL Script [SQLProcTester-Sample.sql]
-(https://github.com/Tricklebyte/SQLProcTester/blob/master/samples/SQL/SQLProcTester-Sample.sql) in the samples\SQL folder.
+### 1.) Setup Demo Database
+Example SQL table, data, and stored procedures are provided in SQL Script [SQLProcTester-Sample.sql](https://github.com/Tricklebyte/SQLProcTester/blob/master/samples/SQL/SQLProcTester-Sample.sql) in the samples\SQL folder.
 <br/> Run this script on an existing SQL Server database to set up the sample stored procedures for the unit tests and examples
 
-### Set Common Input Properties
+### 2.) Set Common Input Properties
 Static class SqlSpClient has static properties for each field of the input model.
 This enables you to set test input properties globally at the class level without including the value in every test input.
 When specified in both places, the input file takes precedence.
@@ -52,7 +51,7 @@ public SpTests()
         }
 ```
 
-### Create the Input Model for the first test 
+### 3.) Create the Input Model for the first test 
 **The input model contains the data required to execute the stored procedure (except for the ConnectionString which has already been set in the Constructor of the test class).**
 <br/> The example test uses a Json file to create the **SpExecInput** input model. 
 <br/> It supplies input values for the stored procedure name and parameters.
@@ -72,11 +71,11 @@ public SpTests()
 }
 ```
 
-### Create the Expected Model for the first test 
+### 4.) Create the Expected Model for the first test 
 **The expected model will be used to verify the result of the SpRunner.RunProcQuery Method.**
-<br/> The example test creates the expected **SpExecResult** model from the following json:
+<br/> The example test creates the expected **SpExecResult** model from the following json\:
 ```json
-<br/> {
+{
   "Duration": 6500000,
   "ReturnValue": 0,
   "ResultText": null,
@@ -121,6 +120,16 @@ public SpTests()
   ]
 }
 ```
+### 5.) Execute Test Method
+```c#
+ SpExecResult actual = SqlSpClient.Execute(input);
+```
+
+### 5.) Assert results using comparator method [SpExecResultNonQuery.IsEquivalent]() 
+```c#
+Assert.True(actual.IsEquivalent(expected));
+```
+
 ### Complete Test Method
 
 ```c#
