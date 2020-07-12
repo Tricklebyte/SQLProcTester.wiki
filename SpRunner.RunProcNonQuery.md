@@ -9,10 +9,9 @@ public static SpExecResult RunProcNonQuery(SpExecInputNonQuery input)
 ## Execution Input
 [SpExecInputNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInputNonQuery)\
 Execution Input Model - 
-Base execution Settings are inherited from [SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput) and may be set at the SpRunner Class level or input model.\
+Base execution Settings are inherited from [SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput) and may be set at the SpRunner Class level or through the input model.\
 Input model settings have precedence and override class level properties when both are present.\
 Non-Query specific fields are set only from the input model.\
-
 
 ## Execution Result
 [SpExecResultNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResultNonQuery)\
@@ -23,15 +22,11 @@ Base execution result Properties are inherited from [SpExecResult](https://githu
 The example uses an XUnit Test project created in Visual Studio 2019
 
 ### 1.) Setup Demo Database
-Example SQL table, data, and stored procedures are provided in SQL Script [SQLProcTester-Sample.sql]
-(https://github.com/Tricklebyte/SQLProcTester/blob/master/samples/SQL/SQLProcTester-Sample.sql) in the samples\SQL folder.
+Example SQL table, data, and stored procedures are provided in SQL Script [SQLProcTester-Sample.sql](https://github.com/Tricklebyte/SQLProcTester/blob/master/samples/SQL/SQLProcTester-Sample.sql) in the samples\SQL folder.
 <br/> Run this script on an existing SQL Server database to set up the sample stored procedures for the unit tests and examples
 
 ### 2.) Set Class Level Input Properties
-Static class SqlSpClient has static properties for each field of the base class input model[SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput).\
-This enables you to set test input properties globally at the class level without including the value in every test input.
-When specified in both places, the input file takes precedence.
-Here in our example we are going to set the connection string at the Class Level in the Constructor of the test class. Then we won't need to repeat it in the test input model for every test. 
+Set the connection string at the Class Level in the Constructor of the test class. Then we won't need to repeat it in the test input model for every test. 
 ```c#
 public SpTests()
         {
@@ -82,10 +77,8 @@ public SpTests()
 }
 
 ```
-for Db row results, see test file [Expected Json](https://github.com/Tricklebyte/SQLProcTester/blob/master/test/TestCases/SpRunner/RunProcNonQuery/Good/Rollback/spDeleteById/expected1.json)
+for Db row results, see test file [expected1.json](https://github.com/Tricklebyte/SQLProcTester/blob/master/test/TestCases/SpRunner/RunProcNonQuery/Good/Rollback/spDeleteById/expected1.json)
 
-
-```
 ### 5.) Execute Test Method
 ```c#
  SpExecResult actual = SqlSpClient.Execute(input);
