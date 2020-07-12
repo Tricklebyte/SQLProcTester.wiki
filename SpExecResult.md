@@ -17,7 +17,8 @@ public class SpExecResult
    When errors are present, the ResultText will contain the Error text
 <br/><br/>
 **DbRows(List\<DbRow\>)**\
-   The query results returned from the stored procedure in the form of **DbRow** objects
+* For Query-Type procedures, the DbRows list will contain the returned results of the procedure execution
+* For Non-Query procedures, the DbRows list will contain the results of the PostInspectSql statement.
 ## Methods
 ### IsEquivalent(SpExecResult)
 Comparator method - performs deep compare and generates detailed error messages to the ResultText property and the Debug Log.\
