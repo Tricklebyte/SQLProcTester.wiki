@@ -67,7 +67,8 @@ public SpTests()
 ```
 
 ### Create the Expected Model for the first test 
-**The expected model will be used to verify the result of the SpRunner.RunProcQuery Method.**
+**The expected model will be used to verify the result of the SpRunner.DeleteById Method.**
+
 <br/> The example test creates the expected **SpExecResult** model from the following json:
 ```json
 <br/> {
@@ -76,41 +77,8 @@ public SpTests()
   "ResultText": null,
   "RowsAffected": null,
   "DbRows": [
-    {
-      "DbFields": [
-        {
-          "Key": "Id",
-          "Value": "1"
-        },
-        {
-          "Key": "LastName",
-          "Value": "Barker"
-        },
-        {
-          "Key": "FirstName",
-          "Value": "Bob"
-        },
-        {
-          "Key": "DateOfBirth",
-          "Value": "1/2/1968 12:00:00 AM"
-        },
-        {
-          "Key": "IsContractor",
-          "Value": "True"
-        },
-        {
-          "Key": "Position",
-          "Value": "Space Travel Agent"
-        },
-        {
-          "Key": "StartDate",
-          "Value": "7/25/2018 12:00:00 AM"
-        },
-        {
-          "Key": "EndDate",
-          "Value": "3/5/2019 12:00:00 AM"
-        }
-      ]
+         .../ for Db row results, see test file [Expected Json](https://github.com/Tricklebyte/SQLProcTester/blob/master/test/TestCases/SpRunner/RunProcNonQuery/Good/Rollback/spDeleteById/expected1.json)
+           ]
     }
   ]
 }
