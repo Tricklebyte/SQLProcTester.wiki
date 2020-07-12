@@ -8,6 +8,7 @@ public static SpExecResult RunProcNonQuery(SpExecInputNonQuery input)
 
 ## Execution Input
 [SpExecInputNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInputNonQuery)\
+Execution Input Model - 
 Base execution Settings are inherited from [SpExecInput](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecInput) and may be set at the SpRunner Class level or input model.\
 Input model settings have precedence and override class level properties when both are present.\
 Non-Query specific fields are set only from the input model.\
@@ -15,16 +16,8 @@ Non-Query specific fields are set only from the input model.\
 
 ## Execution Result
 [SpExecResultNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResultNonQuery)\
-Execution Result Model Properties - Contains execution information and row results when applicable.\
-Base execution result Properties - *inherited from **SpExecResult***
-* **Duration : long** - Elapsed time of execution (milliseconds)
-* **ReturnValue : int** - Will be the returnValue for query procedures, and the number of rows affected for non-query procedures.
-* **ResultText : string** - Execution information written by SpSqlClient including error info.
-* **DBRows : List\<[DbRow](https://github.com/Tricklebyte/SQLProcTester/wiki/DbRow)>** - Each DBRow model represents one row of data returned from the stored procedure's SELECT statement
-<Br/> Execution Result Model Comparator Method 
-* **IsEquivalent(SpExecResult) : bool** - Performs deep compare for easy test assertions.  
-   * **Requirement** - DbRows and DbFields must be in the same order in the actual and expected models
-   * **Note** - IsEquivalent will return false when expected.Duration is *greater than* zero and actual.Duration is *greater than* expected.Duration. In this way, Duration behaves as an upper limit for procedure performance testing. Set expected.Duration to 0 to disable this check.
+Execution Result Model - Contains execution information and row results when applicable.\
+Base execution result Properties are inherited from [SpExecResult](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResult)
 
 ## Example 
 The example uses an XUnit Test project created in Visual Studio 2019
@@ -35,7 +28,7 @@ Example SQL table, data, and stored procedures are provided in SQL Script [SQLPr
 <br/> Run this script on an existing SQL Server database to set up the sample stored procedures for the unit tests and examples
 
 ### Set Common Input Properties
-Static class SqlSpClient has static properties for each field of the input model.
+Static class SqlSpClient has static properties for each field of the base class input model.
 This enables you to set test input properties globally at the class level without including the value in every test input.
 When specified in both places, the input file takes precedence.
 
@@ -51,21 +44,25 @@ public SpTests()
 
 ### Create the Input Model for the first test 
 **The input model contains the data required to execute the stored procedure (except for the ConnectionString which has already been set in the Constructor of the test class).**
-<br/> The example test uses a Json file to create the **SpExecInput** input model. 
-<br/> It supplies input values for the stored procedure name and parameters.
-<br/>  The json below will execute a stored procedure named **spGetById**
+<br/> The example test uses a Json file to create the **SpExecInputNonQuery** input model. 
+<br/> It supplies input values for the stored procedure name, parameters, PostInspectSql, and Rollback setting.
+<br/>  The json below will execute a stored procedure named **spDeleteById**
 <br/>  The Stored Procedure will be executed with a single parameter of type **int**, with the name **id**, and the value **1** 
+<br/>  The PostInspectSql statement will select all rows from the table for test verification
+<br/>  The effects of the stored procedure will be rolled back after the PostInspectSql script has run
 
 ```json
 {
- "SpName": "spGetById",
- "SqlParams": [
+  "SpName": "spDeleteById",
+  "SqlParams": [
     {
       "Name": "id",
-      "Type": "Int",
-      "Value": "1"
+      "Type": "int",
+      "Value": 1
     }
-  ]
+  ],
+  "PostInspectSql": "SELECT * FROM dbo.EmployeePositionHistory",
+  "Rollback": true
 }
 ```
 
