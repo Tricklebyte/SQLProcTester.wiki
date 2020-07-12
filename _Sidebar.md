@@ -14,7 +14,7 @@ ___
 <br/>[SpExecResult](https://github.com/Tricklebyte/SQLProcTester/wiki/SpExecResult)
 <br/>
 ___
-### NON-QUERY PROCEDUREs
+### NON-QUERY PROCEDURES
 [SpRunner.RunProcNonQuery](https://github.com/Tricklebyte/SQLProcTester/wiki/SpRunner.RunProcNonQuery)
 
 **NON-QUERY MODELS**
