@@ -7,7 +7,8 @@ public class SpExecResultNonQuery : SpExecResult
 ``` 
 ## Properties
 ### PostInspectResultText (string)
-When no errors are present, the value will be set to "Success"
+Status of the execution of PostInspectSql SQL text.\
+When no errors are present, the value will be set to "Success"\
 When errors are present, the value will set to the Error text
 
 ## Methods
