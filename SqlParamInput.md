@@ -1,6 +1,6 @@
 # SqlParamInput Class
 Namespace: **SQLProcTester.Models**
-<br/><br/>Simplified Sql Parameter info 
+<br/><br/>Simplified Sql Input Parameter info 
 <br/>Contains all the information required to create SQLCommand.Parameter objects during execution.
 ```C#
 public class SqlParamInput
